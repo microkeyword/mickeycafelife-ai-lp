@@ -1,0 +1,393 @@
+@charset "UTF-8";
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  background-color: #FFD028;
+  color: #000000;
+  line-height: 1.35;
+  width: 210mm;
+  height: 297mm;
+  margin: 0 auto;
+  padding: 6.5mm 9.5mm;
+  -webkit-print-color-adjust: exact;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2mm;
+  padding-bottom: 2mm;
+  border-bottom: 2px solid #000000;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #000000;
+  color: #FFD028;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 6px;
+  margin-bottom: 2px;
+}
+
+.main-title {
+  font-size: 2.15rem;
+  font-weight: 900;
+  color: #000000;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+}
+
+.sub-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #111111;
+  margin-top: 2px;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #FFFFFF;
+  border: 2px solid #000000;
+  padding: 5px 12px;
+  border-radius: 12px;
+}
+
+.profile-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* Producer Message */
+.producer-message {
+  background-color: #FFFDF0;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 6.5px 14px;
+  margin-bottom: 3mm;
+}
+
+.message-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #D99B00;
+  margin-bottom: 2px;
+}
+
+.message-body {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #333333;
+  line-height: 1.38;
+}
+
+/* Main Grid */
+.main-grid {
+  display: grid;
+  grid-template-columns: 1.48fr 1fr;
+  gap: 10px;
+  margin-bottom: 3mm;
+}
+
+.section-title {
+  font-size: 1.05rem;
+  font-weight: 900;
+  margin-bottom: 5px;
+  letter-spacing: -0.3px;
+  white-space: nowrap;
+}
+
+.courses-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6.5px;
+}
+
+.course-card {
+  background-color: #FFFFFF;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 7px 11px;
+  position: relative;
+}
+
+.course-card.popular {
+  background-color: #FFFDF0;
+  border: 3px solid #000000;
+}
+
+.course-badge {
+  position: absolute;
+  top: -9px;
+  left: 11px;
+  background-color: #000000;
+  color: #FFFFFF;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 1px 9px;
+  border-radius: 6px;
+  border: 1px solid #000000;
+}
+
+.popular-badge {
+  background-color: #FFD028;
+  color: #000000;
+}
+
+.course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 2px;
+  margin-bottom: 2px;
+}
+
+.course-title {
+  font-size: 1.20rem;
+  font-weight: 900;
+}
+
+.course-price {
+  font-size: 1.28rem;
+  font-weight: 900;
+}
+
+.price-sub {
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.course-detail {
+  font-size: 0.80rem;
+  color: #333333;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Demo & Guarantee Section */
+.demo-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6.5px;
+}
+
+.qr-card {
+  background-color: #FFFFFF;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 8px;
+  text-align: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.qr-badge {
+  position: absolute;
+  top: -9px;
+  background-color: #FFD028;
+  color: #000000;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 1px 11px;
+  border-radius: 6px;
+  border: 1px solid #000000;
+}
+
+.qr-title {
+  font-size: 1.0rem;
+  font-weight: 900;
+  margin-top: 3px;
+  margin-bottom: 3px;
+}
+
+.qr-image {
+  width: 80px;
+  height: 80px;
+  margin: 1px 0;
+}
+
+.qr-url {
+  font-size: 0.88rem;
+  font-weight: 900;
+  margin-top: 1px;
+}
+
+.qr-sub {
+  font-size: 0.72rem;
+  color: #444444;
+}
+
+.guarantee-card {
+  background-color: #FFFFFF;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 7px 9px;
+}
+
+.guarantee-title {
+  font-size: 0.88rem;
+  font-weight: 900;
+  margin-bottom: 2px;
+}
+
+.guarantee-list {
+  list-style: none;
+  display: flex;
+  gap: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.guarantee-list li::before {
+  content: "・";
+}
+
+.guarantee-sub {
+  font-size: 0.68rem;
+  color: #555555;
+  margin-top: 2px;
+}
+
+/* Table Section */
+.table-section {
+  margin-bottom: 2.5mm;
+}
+
+.table-container {
+  background-color: #FFFFFF;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 6px;
+  overflow: hidden;
+}
+
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.menu-table th {
+  background-color: #FFD028;
+  color: #000000;
+  font-weight: 900;
+  padding: 4px 6px;
+  text-align: left;
+  border-bottom: 2px solid #000000;
+  font-size: 0.86rem;
+}
+
+.menu-table td {
+  padding: 3.5px 6px;
+  border-bottom: 1px dashed #DDD;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.cat-header td {
+  background-color: #000000;
+  color: #FFD028;
+  font-weight: 900;
+  padding: 3.5px 6px;
+  font-size: 0.82rem;
+}
+
+.price-bold {
+  font-weight: 900;
+  font-size: 0.88rem;
+}
+
+.effect {
+  font-size: 0.80rem;
+  color: #222222;
+}
+
+.table-disclaimer {
+  font-size: 0.70rem;
+  color: #444444;
+  margin-top: 3px;
+  text-align: right;
+}
+
+/* Security Bar */
+.security-bar {
+  background-color: #FFFFFF;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  padding: 4.5px 12px;
+  text-align: center;
+  font-size: 0.85rem;
+  margin-bottom: 3mm;
+}
+
+/* Footer Banner */
+.footer-banner {
+  background-color: #000000;
+  color: #FFFFFF;
+  border-radius: 12px;
+  padding: 8px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-sub {
+  color: #FFD028;
+  font-size: 0.85rem;
+  font-weight: 700;
+  display: block;
+}
+
+.footer-title {
+  font-size: 1.10rem;
+  font-weight: 900;
+}
+
+.footer-btn {
+  background-color: #222222;
+  color: #FFFFFF;
+  text-decoration: none;
+  border: 2px solid #FFD028;
+  padding: 5px 13px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.footer-btn span {
+  color: #FFD028;
+}
